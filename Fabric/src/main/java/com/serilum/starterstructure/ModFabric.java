@@ -1,11 +1,11 @@
 package com.serilum.starterstructure;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectiveBlockEvents;
-import com.natamus.collective.fabric.callbacks.CollectiveExplosionEvents;
-import com.natamus.collective.fabric.callbacks.CollectiveMinecraftServerEvents;
-import com.natamus.collective.fabric.callbacks.CollectivePistonEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectiveBlockEvents;
+import com.serilum.collective.fabric.callbacks.CollectiveExplosionEvents;
+import com.serilum.collective.fabric.callbacks.CollectiveMinecraftServerEvents;
+import com.serilum.collective.fabric.callbacks.CollectivePistonEvents;
 import com.serilum.starterstructure.events.StructureCreationEvents;
 import com.serilum.starterstructure.events.StructureProtectionEvents;
 import com.serilum.starterstructure.events.StructureSpawnPointEvents;

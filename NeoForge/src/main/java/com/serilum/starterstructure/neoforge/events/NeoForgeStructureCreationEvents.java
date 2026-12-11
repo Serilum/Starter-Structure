@@ -1,6 +1,6 @@
 package com.serilum.starterstructure.neoforge.events;
 
-import com.natamus.collective.functions.WorldFunctions;
+import com.serilum.collective.functions.WorldFunctions;
 import com.serilum.starterstructure.events.StructureCreationEvents;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.InteractionResult;

@@ -1,6 +1,6 @@
 package com.serilum.starterstructure.events;
 
-import com.natamus.collective.functions.ExplosionFunctions;
+import com.serilum.collective.functions.ExplosionFunctions;
 import com.serilum.starterstructure.config.ConfigHandler;
 import com.serilum.starterstructure.util.Reference;
 import com.serilum.starterstructure.util.Util;

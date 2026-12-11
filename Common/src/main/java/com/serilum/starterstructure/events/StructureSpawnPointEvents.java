@@ -1,7 +1,7 @@
 package com.serilum.starterstructure.events;
 
-import com.natamus.collective.functions.PlayerFunctions;
-import com.natamus.collective.functions.TaskFunctions;
+import com.serilum.collective.functions.PlayerFunctions;
+import com.serilum.collective.functions.TaskFunctions;
 import com.serilum.starterstructure.config.ConfigHandler;
 import com.serilum.starterstructure.util.Reference;
 import com.serilum.starterstructure.util.Util;

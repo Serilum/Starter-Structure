@@ -1,7 +1,7 @@
 package com.serilum.starterstructure;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.starterstructure.forge.config.IntegrateForgeConfig;
 import com.serilum.starterstructure.forge.events.ForgeStructureCreationEvents;
 import com.serilum.starterstructure.forge.events.ForgeStructureProtectionEvents;
